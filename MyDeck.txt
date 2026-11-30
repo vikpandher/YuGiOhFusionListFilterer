@@ -36,11 +36,16 @@ Deck ===========================================================================
 
 
 
-3x 469 = Armed Ninja - Warrior Water 300/300
-1x 589 = Tentacle Plant - Plant Forest 500/600
-2x 635 = Queen's Double - Warrior Earth 350/300
-1x 150 = Akihiron - Aqua Water 1700/1400
-1x 366 = Labyrinth Wall - Rock Earth 0/3000
+1x 026 . Battle Ox - Beast-Warrior Forest 1700/1000
+1x 033 . Judge Man - Warrior Light 2200/1500
+1x 039 . Curse of Dragon - Dragon Wind 2000/1500
+2x 090 . Gyakutenno Megami - Fairy Light 1800/2000
+3x 469 . Armed Ninja - Warrior Water 300/300
+1x 589 . Tentacle Plant - Plant Forest 500/600
+2x 635 . Queen's Double - Warrior Earth 350/300
+1x 150 . Akihiron - Aqua Water 1700/1400
+1x 366 . Labyrinth Wall - Rock Earth 0/3000
+1x 577 . Crow Goblin - Winged Beast Wind 1850/1600
 
 286
 044
