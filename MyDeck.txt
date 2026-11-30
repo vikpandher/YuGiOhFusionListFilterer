@@ -13,32 +13,34 @@ Deck ===========================================================================
 1x 047 - Torike - Beast Earth 1200/600
 1x 122 - Yamatano Dragon Sc - Dragon Wind 900/300
 1x 690 - Fake Trap - Trap
-1x 516 - Muka Muka - Rock Earth 600/300
 1x 526 - Neck Hunter - Fiend Fiend 1750/1900
-1x 591 - Morphing Jar - Rock Earth 700/600
 2x 030 - Zombie Warrior - Zombie Fiend 1200/900
 1x 016 - Time Wizard - Spellcaster Dreams 500/400
 1x 598 - Little Chimera - Beast Wind 600/550
 1x 071 - Jellyfish - Aqua Water 1200/1500
-1x 123 - Dark Plant - Plant Fiend 300/400
 1x 015 - Flame Swordsman - Warrior Fire 1800/1600
-3x 469 - Armed Ninja - Warrior Water 300/300
 1x 204 - Mabarrel - Fiend Fiend 1700/1400
 1x 461 - Bolt Penguin - Thunder Thunder 1100/800
 1x 080 - Uraby - Dinosaur Earth 1500/800
-2x 635 - Queen's Double - Warrior Earth 350/300
 1x 472 - Inhaler - Fiend Fiend 2100/1600
-1x 589 - Tentacle Plant - Plant Forest 500/600
 2x 041 - Celtic Guardian - Warrior Light 1400/1200
-1x 540 - Skelengel - Fairy Light 900/400
 1x 491 - Peacock - Beast Forest 1700/1500
 1x 379 - La Jinn The Mystic - Fiend Shadow 1800/1000
-1x 245 - Meda Bat - Fiend Fiend 800/400
 1x 125 - Faith Bird - Winged Beast Light 1500/1100
+1x 688 - Simochi Allergy - Trap
+1x 098 - Clown Zombie - Zombie Fiend 1350/0
+1x 655 - Cursebreaker - Trap
+2x 522 - Monstrous Bird - Winged Beast Wind 2000/1900
+2x 683 - Bear Trap - Trap
+2x 462 - The Immortal of Th - Thunder Thunder 1500/1300
 
 
 
-2x 522 = Monstrous Bird - Winged Beast Wind 2000/1900
+3x 469 = Armed Ninja - Warrior Water 300/300
+1x 589 = Tentacle Plant - Plant Forest 500/600
+2x 635 = Queen's Double - Warrior Earth 350/300
+1x 150 = Akihiron - Aqua Water 1700/1400
+1x 366 = Labyrinth Wall - Rock Earth 0/3000
 
 286
 044
@@ -48,3 +50,4 @@ Deck ===========================================================================
 036
 077
 468
+032
