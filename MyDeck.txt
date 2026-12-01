@@ -33,6 +33,7 @@ Deck ===========================================================================
 
 
 
+1x 471 . Soul Hunter - Fiend Fiend 2200/1800
 1x 598 . Little Chimera - Beast Wind 600/550
 1x 042 . Faceless Mage - Spellcaster Dreams 1200/2200
 1x 006 . Feral Imp - Fiend Fiend 1300/1400
@@ -55,7 +56,7 @@ Deck ===========================================================================
 1x 459 . Tripwire Beast - Thunder Thunder 1200/1300
 1x 376 . Monster Tamer - Warrior Forest 1800/1600
 1x 627 . Nekogal #2 - Beast-Warrior Forest 1900/ 2000
-1x 500 . Dragon Seeker - Fiend Fiend 2000/2100
+2x 500 . Dragon Seeker - Fiend Fiend 2000/2100
 1x 594 . Rose Spectre of Du - Plant Fiend 2000/1800
 
 286
