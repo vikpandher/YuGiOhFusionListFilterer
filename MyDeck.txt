@@ -1,24 +1,12 @@
 Deck ===========================================================================
 1x 681 - House of Adhesive - Trap
-1x 014 - Battle Steer - Beast-Warrior Fiend 1800/1300
-1x 031 - Koumori Dragon - Dragon Fiend 1500/1200
-1x 043 - Karbonala Warrior - Warrior Earth 1500/1200
 2x 068 - Garoozis - Beast-Warrior Fire 1800/1500
-1x 078 - Axe Raider - Warrior Earth 1700/1150
-1x 650 - Whiptail Crow - Fiend Fiend 1650/1600
 1x 012 - Swamp Battleguard - Warrior Shadow 1800/1500
 1x 690 - Fake Trap - Trap
-1x 526 - Neck Hunter - Fiend Fiend 1750/1900
-1x 016 - Time Wizard - Spellcaster Dreams 500/400
-1x 071 - Jellyfish - Aqua Water 1200/1500
 1x 015 - Flame Swordsman - Warrior Fire 1800/1600
-1x 204 - Mabarrel - Fiend Fiend 1700/1400
 1x 461 - Bolt Penguin - Thunder Thunder 1100/800
-1x 080 - Uraby - Dinosaur Earth 1500/800
 1x 472 - Inhaler - Fiend Fiend 2100/1600
 2x 041 - Celtic Guardian - Warrior Light 1400/1200
-1x 491 - Peacock - Beast Forest 1700/1500
-1x 125 - Faith Bird - Winged Beast Light 1500/1100
 1x 688 - Simochi Allergy - Trap
 1x 655 - Cursebreaker - Trap
 2x 522 - Monstrous Bird - Winged Beast Wind 2000/1900
@@ -30,10 +18,26 @@ Deck ===========================================================================
 3x 039 - Curse of Dragon - Dragon Wind 2000/1500
 2x 001 - B.eye White Dragon - Dragon Light 3000/2500
 1x 033 - Judge Man - Warrior Light 2200/1500
+2x 471 - Soul Hunter - Fiend Fiend 2200/1800
+1x 551 - Dark Elf - Spellcaster Shadow 2000/800
+1x 686 - Widespread Ruin - Trap
+1x 426 - Stone D. - Rock Earth 2000/2300
+1x 400 - Emperor of the Lan - Reptile Water 1800/1500
+1x 453 - Millennium Golem - Rock Earth 2000/2200
+2x 594 - Rose Spectre of Du - Plant Fiend 2000/1800
+1x 401 - Ushi Oni - Fiend Forest 2150/1950
+1x 571 - B. Dragon Jungle - Dragon Forest 2100/1800
+1x 014 - Battle Steer - Beast-Warrior Fiend 1800/1300
 
 
 
-1x 471 . Soul Hunter - Fiend Fiend 2200/1800
+1x 016 . Time Wizard - Spellcaster Dreams 500/400
+1x 491 . Peacock - Beast Forest 1700/1500
+1x 078 . Axe Raider - Warrior Earth 1700/1150
+1x 204 . Mabarrel - Fiend Fiend 1700/1400
+1x 031 . Koumori Dragon - Dragon Fiend 1500/1200
+1x 043 . Karbonala Warrior - Warrior Earth 1500/1200
+2x 526 . Neck Hunter - Fiend Fiend 1750/1900
 1x 598 . Little Chimera - Beast Wind 600/550
 1x 042 . Faceless Mage - Spellcaster Dreams 1200/2200
 1x 006 . Feral Imp - Fiend Fiend 1300/1400
@@ -45,7 +49,6 @@ Deck ===========================================================================
 1x 010 . Blackland Fire Dra - Dragon Shadow 1500/800
 2x 026 . Battle Ox - Beast-Warrior Forest 1700/1000
 5x 090 . Gyakutenno Megami - Fairy Light 1800/2000
-1x 400 . Emperor of the Lan - Reptile Water 1800/1500
 3x 469 . Armed Ninja - Warrior Water 300/300
 1x 589 . Tentacle Plant - Plant Forest 500/600
 2x 635 . Queen's Double - Warrior Earth 350/300
@@ -56,8 +59,10 @@ Deck ===========================================================================
 1x 459 . Tripwire Beast - Thunder Thunder 1200/1300
 1x 376 . Monster Tamer - Warrior Forest 1800/1600
 1x 627 . Nekogal #2 - Beast-Warrior Forest 1900/ 2000
-2x 500 . Dragon Seeker - Fiend Fiend 2000/2100
-1x 594 . Rose Spectre of Du - Plant Fiend 2000/1800
+4x 500 . Dragon Seeker - Fiend Fiend 2000/2100
+1x 441 . Mech Bass - Machine Water 1800/1500
+1x 613 . Twin-headed Thunde - Thunder Thunder 2800/2100
+1x 099 . Pumpking the King - Zombie Forest 1800/2000
 
 286
 044
